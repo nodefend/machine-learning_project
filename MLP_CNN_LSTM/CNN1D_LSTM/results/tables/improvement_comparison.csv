@@ -1,0 +1,4 @@
+model,window,calendar,mae_wh,rmse_wh,r2,delta_mae_wh
+LSTM_2,12,False,26.09537,59.29701,0.57936,0.0
+LSTM_2_Calendar,12,True,24.99881,58.33735,0.59287,-1.09656
+LSTM_2_Window24,24,False,26.19265,59.22476,0.58039,0.09728

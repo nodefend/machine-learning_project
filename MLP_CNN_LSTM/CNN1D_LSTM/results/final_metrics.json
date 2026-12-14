@@ -1,0 +1,175 @@
+{
+  "selected_by_validation_mae": "LSTM_2_Calendar",
+  "selected_neural_architecture": "LSTM_2",
+  "selected_neural_improvement": "LSTM_2_Calendar",
+  "training_peak_threshold_wh": 220.0,
+  "validation": [
+    {
+      "model": "Persistence",
+      "window": 12,
+      "calendar": false,
+      "mae_wh": 25.94522,
+      "rmse_wh": 65.93209,
+      "r2": 0.47996
+    },
+    {
+      "model": "Ridge",
+      "window": 12,
+      "calendar": false,
+      "mae_wh": 28.61493,
+      "rmse_wh": 59.32249,
+      "r2": 0.579
+    },
+    {
+      "model": "Random_Forest",
+      "window": 12,
+      "calendar": false,
+      "mae_wh": 34.88453,
+      "rmse_wh": 65.83749,
+      "r2": 0.48145
+    },
+    {
+      "model": "LSTM_1",
+      "window": 12,
+      "calendar": false,
+      "mae_wh": 26.64955,
+      "rmse_wh": 59.03209,
+      "r2": 0.58311
+    },
+    {
+      "model": "LSTM_2",
+      "window": 12,
+      "calendar": false,
+      "mae_wh": 26.09537,
+      "rmse_wh": 59.29701,
+      "r2": 0.57936
+    },
+    {
+      "model": "CNN1D_LSTM",
+      "window": 12,
+      "calendar": false,
+      "mae_wh": 26.10024,
+      "rmse_wh": 57.90692,
+      "r2": 0.59885
+    },
+    {
+      "model": "LSTM_2_Calendar",
+      "window": 12,
+      "calendar": true,
+      "mae_wh": 24.99881,
+      "rmse_wh": 58.33735,
+      "r2": 0.59287
+    },
+    {
+      "model": "LSTM_2_Window24",
+      "window": 24,
+      "calendar": false,
+      "mae_wh": 26.19265,
+      "rmse_wh": 59.22476,
+      "r2": 0.58039
+    }
+  ],
+  "test": [
+    {
+      "model": "Persistence",
+      "mae_wh": 26.77038,
+      "rmse_wh": 66.88185,
+      "r2": 0.45891
+    },
+    {
+      "model": "Ridge",
+      "mae_wh": 31.16372,
+      "rmse_wh": 61.1112,
+      "r2": 0.54825
+    },
+    {
+      "model": "Random_Forest",
+      "mae_wh": 58.41269,
+      "rmse_wh": 87.23186,
+      "r2": 0.07955
+    },
+    {
+      "model": "LSTM_1",
+      "mae_wh": 30.65004,
+      "rmse_wh": 61.80412,
+      "r2": 0.53795
+    },
+    {
+      "model": "LSTM_2",
+      "mae_wh": 27.47707,
+      "rmse_wh": 61.40249,
+      "r2": 0.54394
+    },
+    {
+      "model": "CNN1D_LSTM",
+      "mae_wh": 29.03138,
+      "rmse_wh": 63.3916,
+      "r2": 0.51391
+    },
+    {
+      "model": "LSTM_2_Calendar",
+      "mae_wh": 29.9302,
+      "rmse_wh": 61.22859,
+      "r2": 0.54652
+    },
+    {
+      "model": "LSTM_2_Window24",
+      "mae_wh": 27.31715,
+      "rmse_wh": 61.52014,
+      "r2": 0.54219
+    }
+  ],
+  "peaks": [
+    {
+      "model": "Persistence",
+      "peak_samples": 240,
+      "peak_mae_wh": 149.41667,
+      "peak_bias_wh": -58.66665
+    },
+    {
+      "model": "Ridge",
+      "peak_samples": 240,
+      "peak_mae_wh": 134.82709,
+      "peak_bias_wh": -93.44814
+    },
+    {
+      "model": "Random_Forest",
+      "peak_samples": 240,
+      "peak_mae_wh": 105.70824,
+      "peak_bias_wh": -49.70108
+    },
+    {
+      "model": "LSTM_1",
+      "peak_samples": 240,
+      "peak_mae_wh": 139.50885,
+      "peak_bias_wh": -115.2975
+    },
+    {
+      "model": "LSTM_2",
+      "peak_samples": 240,
+      "peak_mae_wh": 145.55244,
+      "peak_bias_wh": -129.18137
+    },
+    {
+      "model": "CNN1D_LSTM",
+      "peak_samples": 240,
+      "peak_mae_wh": 147.11078,
+      "peak_bias_wh": -98.86008
+    },
+    {
+      "model": "LSTM_2_Calendar",
+      "peak_samples": 240,
+      "peak_mae_wh": 142.24078,
+      "peak_bias_wh": -127.54621
+    },
+    {
+      "model": "LSTM_2_Window24",
+      "peak_samples": 240,
+      "peak_mae_wh": 144.49452,
+      "peak_bias_wh": -126.07881
+    }
+  ],
+  "seed": 42,
+  "epochs_budget": 14,
+  "forest_trees": 100
+}
